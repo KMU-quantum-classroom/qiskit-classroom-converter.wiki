@@ -114,4 +114,7 @@ We'll be further developing conversions and adding new conversions.
 As an example, we are working on the feature to complete circuits by guessing gates from the matrix.
 
 
+also working on a project to visualize the converting results in a GUI application.
+https://github.com/KMU-quantum-classroom/qiskit-classroom
+
 If you are interested in learning more about the project, check out the GitHub here https://github.com/KMU-quantum-classroom/qiskit-classroom-converter. 
